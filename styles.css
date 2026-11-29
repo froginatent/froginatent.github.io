@@ -120,3 +120,27 @@ html, body {
     text-align: left;
   }
 }
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 1000;
+  background-color: #597596;
+  border-top: 1px solid #ddd;
+  padding: 0.5em 9rem;      /* inner margin: top/bottom 0.5em, left/right 2rem */
+  font-size: 0.85em;
+  color: #ffffff;
+  text-align: left;
+}
+
+.footer p {
+  margin: 0;
+  text-align: left;         /* overrides your "main p" justify rule */
+}
+
+body {
+  padding-bottom: 3em;
+}
