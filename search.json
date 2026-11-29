@@ -1,10 +1,31 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
+    "objectID": "birds/photos.html",
+    "href": "birds/photos.html",
+    "title": "Photo Gallery",
+    "section": "",
+    "text": "Bluethroat\n\n\n\n\n\n\n\nBluethroat\n\n\n\n\n\n\n\nCommon myna\n\n\n\n\n\n\n\n\n\nGrey francolin\n\n\n\n\n\n\n\nEurasian Hoopoe\n\n\n\n\n\n\n\nIndian robin\n\n\n\n\n\n\n\n\n\nGrasshopper?\n\n\n\n\n\n\n\nButterfly (Striped tiger?)\n\n\n\n\n\n\n\nRed-wattled lapwing\n\n\n\n\n\n\n\n\n\nRed-wattled lapwing\n\n\n\n\n\n\n\nShikra"
+  },
+  {
+    "objectID": "birds/iitk.html",
+    "href": "birds/iitk.html",
+    "title": "Birds of IIT Kanpur",
+    "section": "",
+    "text": "So far, I’ve successfully spotted the following inside the IIT Kanpur campus:\n\nAsian Koel\nBlack Drongo\nBlack Kite\nBrown-headed Barbet\nCommon Hawk-Cuckoo\nCommon Myna\nCoppersmith Barbet\nEastern Cattle Egret\nEurasian Collared Dove\nEurasian Thick-knee\nGreater Coucal\nHouse Crow\nIndian Cormorant\nIndian Grey Hornbill\nIndian Peafowl\nIndian Pond Heron\nIndian Scops-Owl\nIndian White-eye\nJungle Babbler\nLaughing Dove\nOriental Magpie-Robin\nPurple Sunbird\nRed-vented Bulbul\nRed-wattled Lapwing\nRed-whiskered Bulbul (Lifer here)\nRock Pigeon\nRose-ringed Parakeet\nRufous Treepie\nWhite-breasted Kingfisher\nWhite-breasted Waterhen\nWhite-browed Wagtail"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
     "title": "Frog in a Tent",
     "section": "",
-    "text": "Frog in a Tent\nHello there! I am Naman Goyal, a human from planet Earth. I am currently a first-year undergraduate pursuing a B.Tech. in Computer Science and Engineering at IIT Kanpur. I have a deep interest in mathematics and music. In particular, I like listening to rock music, playing the guitar and keyboard, and singing. Apart from this, I am also interested in bird-watching and photography. In my free time, I sometimes play table tennis."
+    "text": "Loading…"
+  },
+  {
+    "objectID": "academics/math_blog.html",
+    "href": "academics/math_blog.html",
+    "title": "Mathematics",
+    "section": "",
+    "text": "Here are some posts:\n\nThe Monty Hall Problem\nCross Ratios"
   },
   {
     "objectID": "academics/montyhall.html",
@@ -70,24 +91,10 @@
     "text": "6.1 Further extensions\nSeveral other variations are also possible! For example, we have the quantum version of this problem, where your and Monty’s actions, as well as the states of the doors may be stored in wavefunctions, “kets”. These are represented as \\(|\\psi\\rangle\\). Using various logical gates on the doors can be used to construct the W-state, where 3 qubits are entangled. The W state is\n\\(|W\\rangle = \\frac1{\\sqrt3}\\left(|001\\rangle+|010\\rangle+|100\\rangle\\right)\\)"
   },
   {
-    "objectID": "academics/math_blog.html",
-    "href": "academics/math_blog.html",
-    "title": "Mathematics",
-    "section": "",
-    "text": "Here are some posts:\n\nThe Monty Hall Problem\nCross Ratios"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
+    "objectID": "index.html",
+    "href": "index.html",
     "title": "Frog in a Tent",
     "section": "",
-    "text": "Loading…"
-  },
-  {
-    "objectID": "birds/iitk.html",
-    "href": "birds/iitk.html",
-    "title": "Birds of IIT Kanpur",
-    "section": "",
-    "text": "So far, I’ve successfully spotted the following inside the IIT Kanpur campus:\n\nAsian Koel\nBlack Drongo\nBlack Kite\nBrown-headed Barbet\nCommon Hawk-Cuckoo\nCommon Myna\nCoppersmith Barbet\nEastern Cattle Egret\nEurasian Collared Dove\nEurasian Thick-knee\nGreater Coucal\nHouse Crow\nIndian Cormorant\nIndian Grey Hornbill\nIndian Peafowl\nIndian Pond Heron\nIndian Scops-Owl\nIndian White-eye\nJungle Babbler\nLaughing Dove\nOriental Magpie-Robin\nPurple Sunbird\nRed-vented Bulbul\nRed-wattled Lapwing\nRed-whiskered Bulbul (Lifer here)\nRock Pigeon\nRose-ringed Parakeet\nRufous Treepie\nWhite-breasted Kingfisher\nWhite-breasted Waterhen\nWhite-browed Wagtail"
+    "text": "Frog in a Tent\nHello there! I am Naman Goyal, a human from planet Earth. I am currently a first-year undergraduate pursuing a B.Tech. in Computer Science and Engineering at IIT Kanpur. I have a deep interest in mathematics and music. In particular, I like listening to rock music, playing the guitar and keyboard, and singing. Apart from this, I am also interested in bird-watching and photography. In my free time, I sometimes play table tennis."
   }
 ]

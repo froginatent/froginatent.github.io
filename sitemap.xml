@@ -1,35 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://froginatent.github.io/birds/sirsa.html</loc>
-    <lastmod>2026-11-20T20:34:45.827Z</lastmod>
+    <loc>https://froginatent.github.io/birds/photos.html</loc>
+    <lastmod>2026-11-29T07:27:10.573Z</lastmod>
   </url>
   <url>
-    <loc>https://froginatent.github.io/index.html</loc>
-    <lastmod>2026-11-29T06:15:20.479Z</lastmod>
-  </url>
-  <url>
-    <loc>https://froginatent.github.io/academics/cross.html</loc>
-    <lastmod>2026-11-21T14:36:08.365Z</lastmod>
-  </url>
-  <url>
-    <loc>https://froginatent.github.io/academics/montyhall.html</loc>
-    <lastmod>2026-11-23T18:30:14.593Z</lastmod>
-  </url>
-  <url>
-    <loc>https://froginatent.github.io/music.html</loc>
-    <lastmod>2026-11-21T05:28:48.872Z</lastmod>
-  </url>
-  <url>
-    <loc>https://froginatent.github.io/academics/math_blog.html</loc>
-    <lastmod>2026-11-21T05:28:44.272Z</lastmod>
+    <loc>https://froginatent.github.io/birds/iitk.html</loc>
+    <lastmod>2026-11-26T07:47:23.065Z</lastmod>
   </url>
   <url>
     <loc>https://froginatent.github.io/contact.html</loc>
     <lastmod>2026-11-26T07:44:00.695Z</lastmod>
   </url>
   <url>
-    <loc>https://froginatent.github.io/birds/iitk.html</loc>
-    <lastmod>2026-11-26T07:47:23.065Z</lastmod>
+    <loc>https://froginatent.github.io/academics/math_blog.html</loc>
+    <lastmod>2026-11-21T05:28:44.272Z</lastmod>
+  </url>
+  <url>
+    <loc>https://froginatent.github.io/music.html</loc>
+    <lastmod>2026-11-21T05:28:48.872Z</lastmod>
+  </url>
+  <url>
+    <loc>https://froginatent.github.io/academics/montyhall.html</loc>
+    <lastmod>2026-11-23T18:30:14.593Z</lastmod>
+  </url>
+  <url>
+    <loc>https://froginatent.github.io/academics/cross.html</loc>
+    <lastmod>2026-11-21T14:36:08.365Z</lastmod>
+  </url>
+  <url>
+    <loc>https://froginatent.github.io/index.html</loc>
+    <lastmod>2026-11-29T06:15:20.479Z</lastmod>
+  </url>
+  <url>
+    <loc>https://froginatent.github.io/birds/sirsa.html</loc>
+    <lastmod>2026-11-20T20:34:45.827Z</lastmod>
   </url>
 </urlset>
