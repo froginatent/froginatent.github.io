@@ -47,9 +47,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-8a6c6d3613ab290d596ef53e5f3d5925.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
-<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
-<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -158,7 +155,7 @@ ul.task-list li input[type="checkbox"] {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -179,104 +176,86 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="quarto-layout-panel" data-layout-ncol="3">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/bluethroat1.JPG" class="lightbox" data-gallery="gallery" title="Bluethroat"><img src="photo/bluethroat1.JPG" class="img-fluid figure-img" alt="Bluethroat"></a></p>
-<figcaption>Bluethroat</figcaption>
-</figure>
+<style>
+.gallery { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.gallery a {
+  position: relative;
+  flex: calc(var(--ar, 1.5) * 100) 1 calc(var(--ar, 1.5) * 220px);
+  aspect-ratio: var(--ar, 1.5);
+  overflow: hidden;
+  border-radius: 4px;
+  display: block;
+}
+
+.gallery img {
+  width: 100%; height: 100%;
+  object-fit: cover; display: block;
+  transition: transform .3s ease;
+}
+.gallery a:hover img { transform: scale(1.04); }
+
+/* keeps the last row from stretching huge */
+.gallery::after { content: ""; flex-grow: 1000000; }
+
+/* name caption on hover */
+.gallery a::after {
+  content: attr(data-name);
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 24px 10px 8px;
+  color: #fff;
+  font-size: 0.9rem;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  opacity: 0;
+  transition: opacity .25s ease;
+  pointer-events: none;
+}
+.gallery a:hover::after,
+.gallery a:focus-visible::after { opacity: 1; }
+
+/* phones have no hover, so always show the name there */
+@media (hover: none) {
+  .gallery a::after { opacity: 1; }
+}
+
+@media (max-width: 600px) {
+  .gallery a { flex-basis: calc(var(--ar, 1.5) * 120px); }
+}
+</style>
+
+<div class="gallery column-screen-inset">
+  <a class="lightbox" href="photo/bluethroat1.JPG" data-gallery="gallery" data-glightbox="description: Bluethroat">
+    <img src="photo/bluethroat1.JPG" alt="Bluethroat" loading="lazy"></a>
+  <a class="lightbox" href="photo/bluethroat2.JPG" data-gallery="gallery" data-glightbox="description: Bluethroat">
+    <img src="photo/bluethroat2.JPG" alt="Bluethroat" loading="lazy"></a>
+  <a class="lightbox" href="photo/Common_myna1.JPG" data-gallery="gallery" data-glightbox="description: Common myna">
+    <img src="photo/Common_myna1.JPG" alt="Common myna" loading="lazy"></a>
+  <a class="lightbox" href="photo/Grey_francolin1.JPG" data-gallery="gallery" data-glightbox="description: Grey francolin">
+    <img src="photo/Grey_francolin1.JPG" alt="Grey francolin" loading="lazy"></a>
+  <a class="lightbox" href="photo/hoopoe1.JPG" data-gallery="gallery" data-glightbox="description: Eurasian Hoopoe">
+    <img src="photo/hoopoe1.JPG" alt="Eurasian Hoopoe" loading="lazy"></a>
+  <a class="lightbox" href="photo/Indian_robin1.JPG" data-gallery="gallery" data-glightbox="description: Indian robin">
+    <img src="photo/Indian_robin1.JPG" alt="Indian robin" loading="lazy"></a>
+  <a class="lightbox" href="photo/insect1.JPG" data-gallery="gallery" data-glightbox="description: Grasshopper?">
+    <img src="photo/insect1.JPG" alt="Grasshopper?" loading="lazy"></a>
+  <a class="lightbox" href="photo/insect2.JPG" data-gallery="gallery" data-glightbox="description: Butterfly (Striped tiger?)">
+    <img src="photo/insect2.JPG" alt="Butterfly (Striped tiger?)" loading="lazy"></a>
+  <a class="lightbox" href="photo/Red_lapwing1.JPG" data-gallery="gallery" data-glightbox="description: Red-wattled lapwing">
+    <img src="photo/Red_lapwing1.JPG" alt="Red-wattled lapwing" loading="lazy"></a>
+  <a class="lightbox" href="photo/Red_lapwing2.JPG" data-gallery="gallery" data-glightbox="description: Red-wattled lapwing">
+    <img src="photo/Red_lapwing2.JPG" alt="Red-wattled lapwing" loading="lazy"></a>
+  <a class="lightbox" href="photo/shikra1.JPG" data-gallery="gallery" data-glightbox="description: Shikra">
+    <img src="photo/shikra1.JPG" alt="Shikra" loading="lazy"></a>
 </div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/bluethroat2.JPG" class="lightbox" data-gallery="gallery" title="Bluethroat"><img src="photo/bluethroat2.JPG" class="img-fluid figure-img" alt="Bluethroat"></a></p>
-<figcaption>Bluethroat</figcaption>
-</figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/Common_myna1.JPG" class="lightbox" data-gallery="gallery" title="Common myna"><img src="photo/Common_myna1.JPG" class="img-fluid figure-img" alt="Common myna"></a></p>
-<figcaption>Common myna</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/Grey_francolin1.JPG" class="lightbox" data-gallery="gallery" title="Grey francolin"><img src="photo/Grey_francolin1.JPG" class="img-fluid figure-img" alt="Grey francolin"></a></p>
-<figcaption>Grey francolin</figcaption>
-</figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/hoopoe1.JPG" class="lightbox" data-gallery="gallery" title="Eurasian Hoopoe"><img src="photo/hoopoe1.JPG" class="img-fluid figure-img" alt="Eurasian Hoopoe"></a></p>
-<figcaption>Eurasian Hoopoe</figcaption>
-</figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/Indian_robin1.JPG" class="lightbox" data-gallery="gallery" title="Indian robin"><img src="photo/Indian_robin1.JPG" class="img-fluid figure-img" alt="Indian robin"></a></p>
-<figcaption>Indian robin</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/insect1.JPG" class="lightbox" data-gallery="gallery" title="Grasshopper?"><img src="photo/insect1.JPG" class="img-fluid figure-img" alt="Grasshopper?"></a></p>
-<figcaption>Grasshopper?</figcaption>
-</figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/insect2.JPG" class="lightbox" data-gallery="gallery" title="Butterfly (Striped tiger?)"><img src="photo/insect2.JPG" class="img-fluid figure-img" alt="Butterfly (Striped tiger?)"></a></p>
-<figcaption>Butterfly (Striped tiger?)</figcaption>
-</figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/Red_lapwing1.JPG" class="lightbox" data-gallery="gallery" title="Red-wattled lapwing"><img src="photo/Red_lapwing1.JPG" class="img-fluid figure-img" alt="Red-wattled lapwing"></a></p>
-<figcaption>Red-wattled lapwing</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/Red_lapwing2.JPG" class="lightbox" data-gallery="gallery" title="Red-wattled lapwing"><img src="photo/Red_lapwing2.JPG" class="img-fluid figure-img" alt="Red-wattled lapwing"></a></p>
-<figcaption>Red-wattled lapwing</figcaption>
-</figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="photo/shikra1.JPG" class="lightbox" data-gallery="gallery" title="Shikra"><img src="photo/shikra1.JPG" class="img-fluid figure-img" alt="Shikra"></a></p>
-<figcaption>Shikra</figcaption>
-</figure>
-</div>
-</div>
-</div>
-</div>
+
+<script>
+document.querySelectorAll('.gallery img').forEach(img => {
+  img.parentElement.dataset.name = img.alt;   // name for the hover caption
+  const set = () => img.parentElement.style.setProperty('--ar', img.naturalWidth / img.naturalHeight);
+  img.complete ? set() : img.addEventListener('load', set);
+});
+</script>
 
 
 
@@ -758,38 +737,6 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
-(function() {
-  let previousOnload = window.onload;
-  window.onload = () => {
-    if (previousOnload) {
-      previousOnload();
-    }
-    lightboxQuarto.on('slide_before_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      const href = trigger.getAttribute('href');
-      if (href !== null) {
-        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
-        if (imgEl !== null) {
-          const srcAttr = imgEl.getAttribute("src");
-          if (srcAttr && srcAttr.startsWith("data:")) {
-            slideConfig.href = srcAttr;
-          }
-        }
-      } 
-    });
-  
-    lightboxQuarto.on('slide_after_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(slideNode);
-      }
-    });
-  
-  };
-  
-})();
-          </script>
 
 
 
